@@ -9,7 +9,7 @@ We propose the following tasks; described in order of delivery:
 1. Develop cropland area estimates for CalSIMETAW types for the DWR grid
 1. Update the Detailed Analysis Units (DAU) data layer to the most recent version
 1. Aggregate the cropland area estimates to the County-DAU level, for each year 
-1. Update (dwr-grid-landcover)[https://github.com/CSTARS/dwr-grid-landcover] project with updated code, and data (if reasonable).
+1. Update [dwr-grid-landcover](dwr-grid-landcover) project with updated code, and data (if reasonable).
 
 Past work as shown that CDL data do not always match the acreages reported by farmers.  To that end, we will include a second set of processing that includes perturbation of the CDL acreages to match NASS county census data:
 
